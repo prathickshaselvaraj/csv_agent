@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "csv-agent"
+version = "0.2.0"
+description = "A data-analysis agent modeled on mini-swe-agent"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.optional-dependencies]
+analysis = ["pandas", "matplotlib"]
+
+[project.scripts]
+csv-agent = "csvagent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+csvagent = ["config.toml"]

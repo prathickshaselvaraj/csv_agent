@@ -1,0 +1,7 @@
+date,region,product,units,unit_price
+2026-01-05,North,Widget,10,25.0
+2026-01-12,South,Gadget,4,40.0
+2026-02-03,North,Gadget,7,40.0
+2026-02-18,East,Widget,,25.0
+2026-03-02,South,Widget,12,25.0
+2026-03-21,East,Gadget,9,40.0
