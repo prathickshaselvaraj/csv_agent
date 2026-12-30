@@ -3,3 +3,4 @@ runs/
 live_*.csv
 __pycache__/
 *.egg-info/
+trace.txt
