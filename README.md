@@ -199,7 +199,7 @@ I studied the mini-swe-agent repository on GitHub and built a smaller version.
 | Chart (PNG) from a real run | Passed |
 | `--confirm` | Rejects code and asks again; does not stop on "n". Stop with Ctrl+C. |
 | `--docker` | Not tested (Docker not running) |
-| GitHub Actions workflow | Not tested (not yet run on GitHub) |
+| GitHub Actions workflow | Passed on GitHub Actions (commit `6c8b80f`) |
 
 ## Limitations
 

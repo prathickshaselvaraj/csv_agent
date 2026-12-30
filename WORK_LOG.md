@@ -89,7 +89,7 @@ Cost: 4 steps, about 6,000 tokens.
 ## 7. Not tested
 
 - `--docker`: Docker was not running during development.
-- GitHub Actions workflow: not run on GitHub yet.
+- GitHub Actions workflow: passed on GitHub Actions (commit `6c8b80f`).
 
 ## 8. Known weaknesses
 
